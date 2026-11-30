@@ -1,13 +1,16 @@
 
 import './App.css'
+import {RouterProvider } from 'react-router-dom'
+import router  from './app/router';
+import AppProvider from './app/providers'
 
 function App() {
  
 
   return (
-    <>
-     <h1>mdora crm nov 11</h1>
-    </>
+  <AppProvider>
+     <RouterProvider router={router}/>
+  </AppProvider>
   )
 }
 
