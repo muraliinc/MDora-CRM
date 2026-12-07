@@ -1,0 +1,29 @@
+:root {
+  /* Brand */
+  --color-primary: #5148e5;
+  --color-secondary: #a879d8;
+
+  /* Backgrounds */
+  /* --color-background: #ffffff; */
+  --color-surface: #ffffff;
+
+  /* Text */
+  --color-text-primary: #222222;
+  --color-text-secondary: #777777;
+
+  /* Borders */
+  --color-border: #e7e7eb;
+
+  /* Status */
+  --color-success: #269b55;
+
+  /* Layout */
+  --sidebar-width: 280px;
+  --header-height: 88px;
+   /* --sidebar-width: 280px; */
+  --color-background: #f8f9fc; 
+
+  /* Radius */
+  --radius-card: 16px;
+  --radius-button: 8px;
+}

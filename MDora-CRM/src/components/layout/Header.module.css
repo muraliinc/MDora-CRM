@@ -1,0 +1,9 @@
+.Header {
+  min-height: 80px;
+  padding: 20px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-bottom: 1px solid #e7eaf1;
+}
